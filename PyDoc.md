@@ -7,7 +7,7 @@ To narzędzie jest dostępne jako moduł do instalacji z managera pakietów `pip
 ### Użycie
 Gdy moduł pydoc jest zarejestrowany jako aplikacja w systemie opercyjnym:  
 `pydoc -w MojaKlasa`  
-`pydoc -w MojModul/MojaKlasa`
+`pydoc -w MojModul/MojaKlasa`  
 Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:  
 `python3 -m pydoc -w MojaKlasa`  
 `python3 -m pydoc -w MojModul/MojaKlasa`
