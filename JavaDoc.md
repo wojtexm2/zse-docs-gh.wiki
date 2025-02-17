@@ -2,14 +2,15 @@
 Link: https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm  
 ### Instalacja
 
-To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
-Użycie
+To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 
-javadoc [packages|source-files] [options][@files]
+### Użycie
 
-javadoc MojaKlasa.java
+`javadoc [packages|source-files] [options][@files]`
 
-javadoc *.java
-Wynik
+`javadoc MojaKlasa.java`
+
+`javadoc *.java`
+### Wynik
 
 Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
